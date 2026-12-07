@@ -1,0 +1,11 @@
+{
+  "name": "elisabetta-portfolio",
+  "version": "2.0.0",
+  "description": "Personal portfolio of Elisabetta Maragò",
+  "scripts": {
+    "start": "live-server --port=5500"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

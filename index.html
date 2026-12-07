@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Elisabetta Maragò — IT Support & Help Desk Specialist and Web Developer based in Carpi (MO), Italy. Explore experience, skills, languages, and projects." />
+  <title>Elisabetta Maragò — Portfolio</title>
+
+  <!-- Fonts: Plus Jakarta Sans (clean UI), Fraunces (editorial accent), JetBrains Mono (tags/dates) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <!-- Apply saved theme before first paint (defaults to signature light palette) -->
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      if (savedTheme === "dark" || savedTheme === "light") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    })();
+  </script>
+  <script src="./script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="header" id="site-header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="Elisabetta Maragò — Home">
+        Elisabetta <span class="logo__sep" aria-hidden="true">|</span>
+        <span class="logo__surname">Maragò</span>
+      </a>
+
+      <nav class="navbar" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-i18n="nav.home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+          <li><a href="#education" class="nav-link" data-i18n="nav.journey">Journey</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <!-- Language Switcher -->
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn active" data-lang="en" aria-pressed="true">
+            EN
+          </button>
+          <button type="button" class="lang-switch__btn" data-lang="it" aria-pressed="false">
+            IT
+          </button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Switch to dark mode"
+          title="Switch theme">
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2" />
+            <path d="M12 20v2" />
+            <path d="m4.93 4.93 1.41 1.41" />
+            <path d="m17.66 17.66 1.41 1.41" />
+            <path d="M2 12h2" />
+            <path d="M20 12h2" />
+            <path d="m6.34 17.66-1.41 1.41" />
+            <path d="m19.07 4.93-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open navigation menu"
+          aria-controls="primary-nav" aria-expanded="false">
+          <svg class="icon-menu" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+          </svg>
+          <svg class="icon-close" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ==================== HERO (Warm Apricot) ==================== -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="status-badge">
+            <span class="status-badge__dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Carpi (MO), Italy · IT Support &amp; Web Dev</span>
+          </div>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero.greeting">Hi, I'm</span>
+            <span class="type-name">Elisabetta</span>
+          </h1>
+
+          <div class="hero__role-wrap">
+            <p class="hero__role">
+              <span class="type-role" data-i18n="hero.role">IT Support &amp; Web Developer</span>
+            </p>
+          </div>
+
+          <p class="hero__description" data-i18n="hero.description">
+            6+ years of experience across IT technical support, help desk, and data management.
+            Passionate about technology and web development (HTML, CSS, JavaScript, Node.js).
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">
+              <span data-i18n="hero.ctaProjects">My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary" data-i18n="hero.ctaContact">
+              Let's Talk
+            </a>
+            <a href="./assets/CV-Elisabetta-Marago-2026.pdf" download="CV-Elisabetta-Marago-2026.pdf"
+              class="btn btn--cv">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" x2="12" y1="15" y2="3" />
+              </svg>
+              <span data-i18n="hero.ctaCv">Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero__socials" aria-label="Social links">
+            <a href="https://github.com/EliMarago" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+              </svg>
+              GitHub
+            </a>
+            <a href="https://www.linkedin.com/in/elisabetta-maragò" target="_blank" rel="noopener noreferrer"
+              class="social-pill">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" />
+              </svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Transparent Memoji — NO background box -->
+        <div class="hero__visual reveal">
+          <div class="avatar-stage">
+            <img src="./img/mepc.png" alt="Illustrated avatar of Elisabetta working on a laptop" width="420"
+              height="420" class="avatar-stage__img" />
+            <div class="floating-chip floating-chip--top">
+              <span class="floating-chip__code">&lt;/&gt;</span>
+              <span>HTML · JS · Node.js</span>
+            </div>
+            <div class="floating-chip floating-chip--bottom">
+              <span class="floating-chip__num">6+</span>
+              <span data-i18n="hero.chipExperience">Years IT &amp; Data</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT (Signature Coral) ==================== -->
+    <section class="section section--coral" id="about">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow" data-i18n="about.eyebrow">Get to know me</span>
+          <h2 class="section__title">
+            <span data-i18n="about.titleLead">About</span>
+            <span class="title-accent" data-i18n="about.titleAccent">Me</span>
+          </h2>
+        </header>
+
+        <div class="about__grid">
+          <div class="about__media reveal">
+            <div class="portrait-frame">
+              <img src="./img/DSC_1099-2BW.jpg" alt="Black and white portrait of Elisabetta Maragò" loading="lazy"
+                class="portrait-frame__img" />
+            </div>
+          </div>
+
+          <div class="about__content reveal">
+            <h3 class="about__subtitle" data-i18n="about.subtitle">
+              Help Desk &amp; IT Technical Support / Web Developer
+            </h3>
+
+            <p data-i18n="about.p1">
+              With over 6 years of experience spanning customer assistance, IT technical support,
+              and data management, I work daily with management software, databases, networking,
+              and hardware configuration—solving user issues with patience and precision.
+            </p>
+            <p data-i18n="about.p2">
+              My passion for technology led me to dive into web development through dedicated
+              training in HTML, CSS, JavaScript, Node.js, and EJS, turning ideas into clean,
+              responsive web interfaces.
+            </p>
+            <p data-i18n="about.p3">
+              Outside of tech, I love photography and photo editing—a creative hobby that sharpens
+              my attention to detail. I'm sunny, reliable, goal-oriented, and thrive in
+              collaborative teams.
+            </p>
+
+            <dl class="about__stats">
+              <div class="stat-card">
+                <dt data-i18n="about.stat1Label">Experience</dt>
+                <dd data-i18n="about.stat1Value">6+ Years</dd>
+              </div>
+              <div class="stat-card">
+                <dt data-i18n="about.stat2Label">Languages</dt>
+                <dd data-i18n="about.stat2Value">4 Spoken</dd>
+              </div>
+              <div class="stat-card">
+                <dt data-i18n="about.stat3Label">Web Projects</dt>
+                <dd data-i18n="about.stat3Value">12 Live</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== JOURNEY (Soft Warm Apricot) ==================== -->
+    <section class="section section--apricot" id="education">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow" data-i18n="journey.eyebrow">Background</span>
+          <h2 class="section__title">
+            <span data-i18n="journey.titleLead">My</span>
+            <span class="title-accent" data-i18n="journey.titleAccent">Journey</span>
+          </h2>
+        </header>
+
+        <div class="journey__grid">
+          <!-- Experience Column (First for recruiter priority) -->
+          <div class="journey__column reveal">
+            <h3 class="journey__heading">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+              <span data-i18n="journey.expHeading">Experience</span>
+            </h3>
+
+            <div class="timeline">
+              <article class="timeline__card">
+                <div class="timeline__date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                    <line x1="16" x2="16" y1="2" y2="6" />
+                    <line x1="8" x2="8" y1="2" y2="6" />
+                    <line x1="3" x2="21" y1="10" y2="10" />
+                  </svg>
+                  <span data-i18n="journey.exp1Date">10/2025 – Present</span>
+                </div>
+                <h4 class="timeline__title" data-i18n="journey.exp1Title">
+                  Help Desk – Technical Support
+                </h4>
+                <p class="timeline__org">Nemesix · Carpi (MO)</p>
+                <ul class="timeline__list">
+                  <li data-i18n="journey.exp1B1">
+                    End-to-end management of customer support requests, from intake to resolution.
+                  </li>
+                  <li data-i18n="journey.exp1B2">
+                    Installation and configuration of POS systems and printers.
+                  </li>
+                  <li data-i18n="journey.exp1B3">
+                    TCP/IP network troubleshooting, software testing, and bug reporting.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="timeline__card">
+                <div class="timeline__date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                    <line x1="16" x2="16" y1="2" y2="6" />
+                    <line x1="8" x2="8" y1="2" y2="6" />
+                    <line x1="3" x2="21" y1="10" y2="10" />
+                  </svg>
+                  <span>01/2019 – 01/2024</span>
+                </div>
+                <h4 class="timeline__title" data-i18n="journey.exp2Title">
+                  Data Entry &amp; User Support
+                </h4>
+                <p class="timeline__org">Competitoor · Carpi (MO)</p>
+                <ul class="timeline__list">
+                  <li data-i18n="journey.exp2B1">
+                    Data entry and verification for e-commerce price monitoring databases.
+                  </li>
+                  <li data-i18n="journey.exp2B2">
+                    Data extraction and quality checks via SQL queries using DBeaver.
+                  </li>
+                  <li data-i18n="journey.exp2B3">
+                    Technical support guiding clients through software applications.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="timeline__card">
+                <div class="timeline__date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                    <line x1="16" x2="16" y1="2" y2="6" />
+                    <line x1="8" x2="8" y1="2" y2="6" />
+                    <line x1="3" x2="21" y1="10" y2="10" />
+                  </svg>
+                  <span>2016 – 2017</span>
+                </div>
+                <h4 class="timeline__title" data-i18n="journey.exp3Title">
+                  Front Office Assistant
+                </h4>
+                <p class="timeline__org" data-i18n="journey.exp3Org">
+                  Allianz Assicurazioni (2016) · CGIL (2017) · Carpi (MO)
+                </p>
+                <p class="timeline__text" data-i18n="journey.exp3Desc">
+                  School-to-work internship focused on client reception, incoming phone support,
+                  and document archive management.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="journey__column reveal">
+            <h3 class="journey__heading">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+              <span data-i18n="journey.eduHeading">Education</span>
+            </h3>
+
+            <div class="timeline">
+              <article class="timeline__card">
+                <div class="timeline__date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                    <line x1="16" x2="16" y1="2" y2="6" />
+                    <line x1="8" x2="8" y1="2" y2="6" />
+                    <line x1="3" x2="21" y1="10" y2="10" />
+                  </svg>
+                  <span data-i18n="journey.edu1Date">2024 – Present</span>
+                </div>
+                <h4 class="timeline__title" data-i18n="journey.edu1Title">
+                  Web Development Training
+                </h4>
+                <p class="timeline__org" data-i18n="journey.edu1Org">
+                  Online Courses &amp; Practical Projects
+                </p>
+                <p class="timeline__text" data-i18n="journey.edu1Desc">
+                  Hands-on training in HTML, CSS, JavaScript, Node.js, and EJS, building
+                  responsive web apps, landing pages, and interactive tools.
+                </p>
+              </article>
+
+              <article class="timeline__card">
+                <div class="timeline__date">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+                    <line x1="16" x2="16" y1="2" y2="6" />
+                    <line x1="8" x2="8" y1="2" y2="6" />
+                    <line x1="3" x2="21" y1="10" y2="10" />
+                  </svg>
+                  <span>2018</span>
+                </div>
+                <h4 class="timeline__title" data-i18n="journey.edu2Title">
+                  Technical Diploma in Tourism Services
+                </h4>
+                <p class="timeline__org">Istituto Meucci · Carpi (MO)</p>
+                <p class="timeline__text" data-i18n="journey.edu2Desc">
+                  Strong foundation in communication, organization, customer care, and three
+                  foreign languages (English, French, Spanish).
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & LANGUAGES (Signature Slate Blue) ==================== -->
+    <section class="section section--slate" id="skills">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow" data-i18n="skills.eyebrow">Capabilities</span>
+          <h2 class="section__title">
+            <span data-i18n="skills.titleLead">My</span>
+            <span class="title-accent" data-i18n="skills.titleAccent">Skills</span>
+          </h2>
+        </header>
+
+        <!-- Row 1: Animated Progress Bars (Tech Skills + Languages) -->
+        <div class="skills__grid skills__grid--top">
+          <!-- Technical Skills (Progress Bars) -->
+          <article class="skills-card reveal">
+            <h3 class="skills-card__title skills-card__title--icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+              <span data-i18n="skills.techTitle">Tech Skills</span>
+            </h3>
+            <ul class="skill-list">
+              <li class="skill-item" style="--skill-level: 60%">
+                <div class="skill-item__meta">
+                  <span>HTML</span>
+                  <span class="skill-item__pct">60%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="HTML 60%">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 60%">
+                <div class="skill-item__meta">
+                  <span>CSS</span>
+                  <span class="skill-item__pct">60%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="CSS 60%">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 40%">
+                <div class="skill-item__meta">
+                  <span>JavaScript</span>
+                  <span class="skill-item__pct">40%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="JavaScript 40%">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 60%">
+                <div class="skill-item__meta">
+                  <span>Lightroom</span>
+                  <span class="skill-item__pct">60%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="Lightroom 60%">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 50%">
+                <div class="skill-item__meta">
+                  <span>Photoshop</span>
+                  <span class="skill-item__pct">50%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="Photoshop 50%">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 30%">
+                <div class="skill-item__meta">
+                  <span>MySQL</span>
+                  <span class="skill-item__pct">30%</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="MySQL 30%">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Languages (Progress Bars) -->
+          <article class="skills-card reveal">
+            <h3 class="skills-card__title skills-card__title--icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" x2="22" y1="12" y2="12" />
+                <path
+                  d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+              <span data-i18n="skills.langTitle">Languages</span>
+            </h3>
+            <ul class="skill-list">
+              <li class="skill-item" style="--skill-level: 100%">
+                <div class="skill-item__meta">
+                  <span data-i18n="skills.langIt">Italian</span>
+                  <span class="skill-item__pct" data-i18n="skills.langNative">Native</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="Italian Native">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 70%">
+                <div class="skill-item__meta">
+                  <span data-i18n="skills.langEn">English</span>
+                  <span class="skill-item__pct">B1</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="English B1">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 40%">
+                <div class="skill-item__meta">
+                  <span data-i18n="skills.langFr">French</span>
+                  <span class="skill-item__pct">B1</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="French B1">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+              <li class="skill-item" style="--skill-level: 50%">
+                <div class="skill-item__meta">
+                  <span data-i18n="skills.langEs">Spanish</span>
+                  <span class="skill-item__pct">B1</span>
+                </div>
+                <div class="skill-bar" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"
+                  aria-label="Spanish B1">
+                  <span class="skill-bar__fill"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Row 2: Pill Cards (IT Support, Tools & Data, Soft Skills) -->
+        <div class="skills-categories skills-categories--three">
+          <article class="skills-card reveal">
+            <h3 class="skills-card__title skills-card__title--icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+              </svg>
+              <span data-i18n="skills.catIt">IT Support</span>
+            </h3>
+            <ul class="tag-list">
+              <li class="skill-pill">Help Desk</li>
+              <li class="skill-pill" data-i18n="skills.tcpip">TCP/IP Networks</li>
+              <li class="skill-pill" data-i18n="skills.pos">POS &amp; Printers</li>
+              <li class="skill-pill" data-i18n="skills.testing">Software Testing</li>
+            </ul>
+          </article>
+
+          <article class="skills-card reveal">
+            <h3 class="skills-card__title skills-card__title--icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" />
+                <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" />
+              </svg>
+              <span data-i18n="skills.catTools">Tools &amp; Data</span>
+            </h3>
+            <ul class="tag-list">
+              <li class="skill-pill">Node.js</li>
+              <li class="skill-pill">EJS</li>
+              <li class="skill-pill">Git / GitHub</li>
+              <li class="skill-pill">VS Code</li>
+              <li class="skill-pill">DBeaver</li>
+              <li class="skill-pill">Excel</li>
+              <li class="skill-pill">Google Sheets</li>
+            </ul>
+          </article>
+
+          <article class="skills-card reveal">
+            <h3 class="skills-card__title skills-card__title--icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+              <span data-i18n="skills.softTitle">Soft Skills</span>
+            </h3>
+            <ul class="tag-list tag-list--soft">
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.problemSolving">Problem Solving</li>
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.teamwork">Teamwork</li>
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.goalOriented">Goal-Oriented</li>
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.reliability">Reliability</li>
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.flexibility">Flexibility</li>
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.timeManagement">Time Management</li>
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.creativity">Creativity</li>
+              <li class="skill-pill skill-pill--soft" data-i18n="skills.empathy">Client Empathy</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS (Signature Coral) ==================== -->
+    <section class="section section--coral" id="projects">
+      <div class="container">
+        <header class="section__header reveal">
+          <span class="section__eyebrow" data-i18n="projects.eyebrow">Selected Work</span>
+          <h2 class="section__title">
+            <span data-i18n="projects.titleLead">My</span>
+            <span class="title-accent" data-i18n="projects.titleAccent">Projects</span>
+          </h2>
+          <p class="section__lead" data-i18n="projects.lead">
+            Here are some of the web apps, interactive experiments, and landing pages I built
+            while sharpening my front-end skills.
+          </p>
+        </header>
+
+        <!-- Category Filter -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            <span data-i18n="projects.filterAll">All</span>
+            <span class="filter-btn__count">12</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="app" role="tab" aria-selected="false">
+            <span data-i18n="projects.filterApps">JavaScript Apps</span>
+            <span class="filter-btn__count">7</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="ui" role="tab" aria-selected="false">
+            <span data-i18n="projects.filterUi">Web Design &amp; UI</span>
+            <span class="filter-btn__count">5</span>
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="ui">
+            <div class="project-card__media">
+              <img src="./img/photography.jpg" alt="Elisabetta Photography personal portfolio website screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagUi">Web Design &amp; UI</span>
+              <h3 class="project-card__title">Elisabetta Photography</h3>
+              <p class="project-card__desc" data-i18n="projects.pPhotography">
+                My personal photography portfolio showcasing curated shots, visual storytelling, and photo editing work.
+              </p>
+              <a href="https://elisabettaphotography.it/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.visitSite">Visit Website</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-card__media">
+              <img src="./img/forkyApp.jpg" alt="Forkify recipe web application screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagApp">JavaScript App</span>
+              <h3 class="project-card__title">Forkify App</h3>
+              <p class="project-card__desc" data-i18n="projects.pForkify">
+                Recipe search and bookmarking web application powered by live API integration.
+              </p>
+              <a href="https://fokify-app-elim.netlify.app/#664c8f193e7aa067e94e8a65" target="_blank"
+                rel="noopener noreferrer" class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-card__media">
+              <img src="./img/Bankist-App.png" alt="Bankist banking interface screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagApp">JavaScript App</span>
+              <h3 class="project-card__title">Bankist App</h3>
+              <p class="project-card__desc" data-i18n="projects.pBankistApp">
+                Minimalist banking dashboard featuring transfers, loans, and movement tracking.
+              </p>
+              <a href="https://elimarago.github.io/Bankist-App/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ui">
+            <div class="project-card__media">
+              <img src="./img/bankistWebPage.jpg" alt="Bankist landing page screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagUi">Web Design &amp; UI</span>
+              <h3 class="project-card__title">Bankist Web Page</h3>
+              <p class="project-card__desc" data-i18n="projects.pBankistWeb">
+                Marketing landing page with tabbed components, lazy loading, and smooth scrolling.
+              </p>
+              <a href="https://elimarago.github.io/Bankist-WebPage/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-card__media">
+              <img src="./img/todolist.jpg" alt="To Do List App screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagApp">JavaScript App</span>
+              <h3 class="project-card__title">To Do List App</h3>
+              <p class="project-card__desc" data-i18n="projects.pTodo">
+                Clean task manager to organize, check off, and manage daily to-dos quickly.
+              </p>
+              <a href="https://todolist-webpage-em.netlify.app/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ui">
+            <div class="project-card__media">
+              <img src="./img/omnifood.jpg" alt="Omnifood healthy meal subscription website screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagUi">Web Design &amp; UI</span>
+              <h3 class="project-card__title">Omnifood</h3>
+              <p class="project-card__desc" data-i18n="projects.pOmnifood">
+                Modern responsive food-delivery landing page built with semantic HTML, CSS Grid, and Flexbox.
+              </p>
+              <a href="https://elimarago.github.io/Omnifood-/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-card__media">
+              <img src="./img/myMenuApp.jpg" alt="My Menu interactive restaurant menu screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagApp">JavaScript App</span>
+              <h3 class="project-card__title">My Menu</h3>
+              <p class="project-card__desc" data-i18n="projects.pMenu">
+                Dynamic restaurant menu featuring interactive category filtering and item cards.
+              </p>
+              <a href="https://elimarago.github.io/MyMenu/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ui">
+            <div class="project-card__media">
+              <img src="./img/dogMeetApp.png" alt="Dog Meet App landing page screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagUi">Web Design &amp; UI</span>
+              <h3 class="project-card__title">Dog Meet App</h3>
+              <p class="project-card__desc" data-i18n="projects.pDogMeet">
+                Responsive product landing page inspired by TinDog with pricing and testimonials.
+              </p>
+              <a href="https://elimarago.github.io/TinDog-WebSite/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="ui">
+            <div class="project-card__media">
+              <img src="./img/mondry.png" alt="Mondrian CSS Grid artwork project screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagUi">Web Design &amp; UI</span>
+              <h3 class="project-card__title">Mondrian Project</h3>
+              <p class="project-card__desc" data-i18n="projects.pMondrian">
+                Geometric art composition recreated purely with CSS Grid layout techniques.
+              </p>
+              <a href="https://elimarago.github.io/Mondrian-Project/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-card__media">
+              <img src="./img/guessMyNumber.jpg" alt="Guess My Number retro browser game screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagApp">JavaScript App</span>
+              <h3 class="project-card__title">Guess My Number</h3>
+              <p class="project-card__desc" data-i18n="projects.pGuess">
+                Retro-styled number guessing game with live score tracking and high-score logic.
+              </p>
+              <!-- NOTE: Update href below if Guess My Number has its own repository URL -->
+              <a href="https://elimarago.github.io/Color-Flipper/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-card__media">
+              <img src="./img/lumiai.jpg" alt="LumiAI AI super resolution photo and video upscaling app screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagApp">JavaScript App</span>
+              <h3 class="project-card__title">LumiAI</h3>
+              <p class="project-card__desc" data-i18n="projects.pLumiAi">
+                AI super-resolution web app (ESRGAN) to upscale photos and videos up to 8× in Ultra HD clarity.
+              </p>
+              <a href="https://elimarago.github.io/LumiAI/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="app">
+            <div class="project-card__media">
+              <img src="./img/pigGame.jpg" alt="Pig Game two-player dice browser game screenshot" loading="lazy" />
+            </div>
+            <div class="project-card__body">
+              <span class="project-card__tag" data-i18n="projects.tagApp">JavaScript App</span>
+              <h3 class="project-card__title">Pig Game</h3>
+              <p class="project-card__desc" data-i18n="projects.pPigGame">
+                Two-player JavaScript dice game with turn-based scoring, hold strategy, and instant reset.
+              </p>
+              <a href="https://elimarago.github.io/Pig-Game/" target="_blank" rel="noopener noreferrer"
+                class="project-card__link">
+                <span data-i18n="projects.liveDemo">Live Demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT (Warm Apricot) ==================== -->
+    <section class="section section--apricot-strong" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <span class="section__eyebrow" data-i18n="contact.eyebrow">Get in touch</span>
+          <h2 class="section__title">
+            <span data-i18n="contact.titleLead">Contact</span>
+            <span class="title-accent" data-i18n="contact.titleAccent">Me!</span>
+          </h2>
+          <p class="contact-panel__lead" data-i18n="contact.lead">
+            Interested in collaborating or have a question about my work? Reach out directly via
+            email or connect with me on LinkedIn and GitHub.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="https://www.linkedin.com/in/elisabetta-maragò" target="_blank"
+              rel="noopener noreferrer">
+              <span class="contact-card__icon contact-card__icon--linkedin" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+                  <path
+                    d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z" />
+                </svg>
+              </span>
+              <span class="contact-card__label">LinkedIn</span>
+              <span class="contact-card__value">in/elisabetta-maragò</span>
+            </a>
+
+            <div class="contact-card contact-card--email">
+              <a class="contact-card__main" href="mailto:elisabetta998@hotmail.it">
+                <span class="contact-card__icon contact-card__icon--email" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+                <span class="contact-card__label">Email</span>
+                <span class="contact-card__value">elisabetta998@hotmail.it</span>
+              </a>
+              <button type="button" class="copy-btn" id="copy-email" data-email="elisabetta998@hotmail.it"
+                data-i18n="contact.copy" aria-label="Copy email address">
+                Copy
+              </button>
+            </div>
+
+            <a class="contact-card" href="https://github.com/EliMarago" target="_blank" rel="noopener noreferrer">
+              <span class="contact-card__icon contact-card__icon--github" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 16 16" fill="currentColor">
+                  <path
+                    d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z" />
+                </svg>
+              </span>
+              <span class="contact-card__label">GitHub</span>
+              <span class="contact-card__value">@EliMarago</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER (Slate Blue) ==================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">
+        &copy; <span id="current-year">2026</span> Elisabetta Maragò.
+        <span data-i18n="footer.madeIn">Crafted with care in Italy.</span>
+      </p>
+      <a href="#home" class="back-to-top" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m18 15-6-6-6 6" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+</body>
+
+</html>
