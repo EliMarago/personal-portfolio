@@ -15,7 +15,7 @@ const TRANSLATIONS = {
     "nav.projects": "Projects",
     "nav.contact": "Contact",
 
-    "hero.badge": "Carpi (MO), Italy · IT Support & Web Dev",
+    "hero.badge": "Italy · IT Support & Web Dev",
     "hero.greeting": "Hi, I'm",
     "hero.role": "IT Support & Web Developer",
     "hero.description":
@@ -159,7 +159,7 @@ const TRANSLATIONS = {
     "nav.projects": "Progetti",
     "nav.contact": "Contatti",
 
-    "hero.badge": "Carpi (MO), Italia · Supporto IT & Web Dev",
+    "hero.badge": "Italia · Supporto IT & Web Dev",
     "hero.greeting": "Ciao, sono",
     "hero.role": "Supporto IT & Web Developer",
     "hero.description":
