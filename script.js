@@ -295,7 +295,7 @@ const TRANSLATIONS = {
   },
 };
 
-let currentLang = "en";
+let currentLang = "it";
 
 document.addEventListener("DOMContentLoaded", () => {
   initLanguageSwitcher();
@@ -310,17 +310,17 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* ==========================================================================
-   1. LANGUAGE SWITCHER (EN / IT)
+   1. LANGUAGE SWITCHER (IT / EN — Italian default)
    ========================================================================== */
 function initLanguageSwitcher() {
   const buttons = document.querySelectorAll(".lang-switch__btn");
   if (!buttons.length) return;
 
   const savedLang = localStorage.getItem("portfolio-lang");
-  const initialLang = savedLang === "it" || savedLang === "en" ? savedLang : "en";
+  const initialLang = savedLang === "en" || savedLang === "it" ? savedLang : "it";
 
-  const applyLanguage = (lang) => {
-    const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
+  const applyLanguage = (lang, persist = false) => {
+    const dict = TRANSLATIONS[lang] || TRANSLATIONS.it;
     currentLang = lang;
 
     document.documentElement.lang = lang;
@@ -341,19 +341,21 @@ function initLanguageSwitcher() {
       btn.setAttribute("aria-pressed", String(isSelected));
     });
 
-    localStorage.setItem("portfolio-lang", lang);
+    if (persist) {
+      localStorage.setItem("portfolio-lang", lang);
+    }
   };
 
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
       const nextLang = btn.dataset.lang;
       if (nextLang && nextLang !== currentLang) {
-        applyLanguage(nextLang);
+        applyLanguage(nextLang, true);
       }
     });
   });
 
-  applyLanguage(initialLang);
+  applyLanguage(initialLang, false);
 }
 
 /* ==========================================================================
