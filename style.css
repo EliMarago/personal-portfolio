@@ -292,7 +292,6 @@ ol {
   background-color: transparent;
   border-bottom: 1px solid transparent;
   transition:
-    transform 300ms var(--ease-out),
     background-color var(--transition-base),
     border-color var(--transition-base),
     box-shadow var(--transition-base);
@@ -304,10 +303,6 @@ ol {
   -webkit-backdrop-filter: blur(14px);
   border-bottom-color: var(--border);
   box-shadow: var(--shadow-sm);
-}
-
-.header.is-hidden {
-  transform: translateY(-100%);
 }
 
 .header__inner {
@@ -842,9 +837,9 @@ ol {
    ========================================================================== */
 .about__grid {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
+  grid-template-columns: 0.7fr 1.3fr;
   align-items: center;
-  gap: clamp(2.5rem, 6vw, 4.75rem);
+  gap: clamp(2rem, 5vw, 4rem);
 }
 
 .about__media {
@@ -854,7 +849,7 @@ ol {
 
 .portrait-frame {
   position: relative;
-  width: min(100%, 350px);
+  width: min(100%, 260px);
   aspect-ratio: 4 / 5;
   border-radius: var(--radius-lg);
 }
@@ -1581,6 +1576,10 @@ ol {
     text-align: center;
   }
 
+  .portrait-frame {
+    width: min(100%, 230px);
+  }
+
   .about__content {
     max-width: 640px;
     margin-inline: auto;
@@ -1655,6 +1654,14 @@ ol {
 
   .about__stats {
     grid-template-columns: 1fr;
+  }
+
+  .portrait-frame {
+    width: min(100%, 190px);
+  }
+
+  .portrait-frame::before {
+    inset: 10px -10px -10px 10px;
   }
 
   .hero__actions {

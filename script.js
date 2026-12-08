@@ -145,7 +145,7 @@ const TRANSLATIONS = {
     "contact.copy": "Copy",
     "contact.copied": "Copied!",
 
-    "footer.madeIn": "Crafted with care in Italy.",
+    "footer.madeIn": "All rights reserved.",
   },
 
   it: {
@@ -291,7 +291,7 @@ const TRANSLATIONS = {
     "contact.copy": "Copia",
     "contact.copied": "Copiata!",
 
-    "footer.madeIn": "Realizzato con cura in Italia.",
+    "footer.madeIn": "Tutti i diritti riservati.",
   },
 };
 
@@ -432,33 +432,15 @@ function initMobileMenu() {
 }
 
 /* ==========================================================================
-   4. SMART STICKY HEADER
+   4. STICKY HEADER
    ========================================================================== */
 function initHeaderBehavior() {
   const header = document.getElementById("site-header");
-  const nav = document.getElementById("primary-nav");
   if (!header) return;
-
-  let lastScrollY = Math.max(window.scrollY, 0);
-  const SCROLL_THRESHOLD = 10;
 
   const onScroll = () => {
     const currentScrollY = Math.max(window.scrollY, 0);
-    const isMenuOpen = nav && nav.classList.contains("is-open");
-
     header.classList.toggle("is-scrolled", currentScrollY > 24);
-
-    if (isMenuOpen || currentScrollY < 120) {
-      header.classList.remove("is-hidden");
-      lastScrollY = currentScrollY;
-      return;
-    }
-
-    const delta = currentScrollY - lastScrollY;
-    if (Math.abs(delta) < SCROLL_THRESHOLD) return;
-
-    header.classList.toggle("is-hidden", delta > 0);
-    lastScrollY = currentScrollY;
   };
 
   window.addEventListener("scroll", onScroll, { passive: true });
